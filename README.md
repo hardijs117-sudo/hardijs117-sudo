@@ -1,4 +1,2 @@
-# trouxi
-
-
+![Trouxi](./banner.png)
 
